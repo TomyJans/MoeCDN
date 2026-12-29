@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="554" height="554" viewBox="0 0 554 554" fill="none" role="img" aria-labelledby="title">
+  <title id="title">默认头像</title>
+  <circle cx="277" cy="277" r="277" fill="#C1C1C1"/>
+  <g fill="#777978">
+    <circle cx="277" cy="185.5" r="81.5"/>
+    <path d="M139 443.5C129.1 443.5 121.4 435.2 122.7 425.4C132.4 347.8 197.8 288 277 288C356.2 288 421.6 347.8 431.3 425.4C432.6 435.2 424.9 443.5 415 443.5H139Z"/>
+  </g>
+</svg>
